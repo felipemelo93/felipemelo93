@@ -1,9 +1,6 @@
-# 👋 Hola, soy Felipe Melo
-### 🚀 Ingeniero de Sistemas | Full Stack Developer | Data & Web Enthusiast
+# 👨‍💻 Felipe Melo – Full Stack Developer  
 
-<p align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="200"/>
-</p>
+📌 Ingeniero de Sistemas | Especialista en Desarrollo Web | Apasionado por el análisis de datos y la automatización.  
 
 ---
 
@@ -71,11 +68,11 @@
 ---
 
 ## 📬 Contacto
+- 📍 **Ubicación:** Cali, Valle del Cauca – Colombia  
+- 📞 **Teléfono:** +57 3156103928  
 - 🔗 [LinkedIn](https://www.linkedin.com/in/felipe-melo-b67057248/)  
 - 💻 [GitHub](https://github.com/felipemelo93)  
-- 📧 **felipemelo9318.fm@gmail.com**
-- 3156103928
-  
+- 📧 **felipemelo93@gmail.com**
 
 ---
 
