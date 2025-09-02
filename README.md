@@ -72,7 +72,7 @@
 - 📞 **Teléfono:** +57 3156103928  
 - 🔗 [LinkedIn](https://www.linkedin.com/in/felipe-melo-b67057248/)  
 - 💻 [GitHub](https://github.com/felipemelo93)  
-- 📧 **felipemelo93@gmail.com**
+- 📧 **felipemelo9318.fm@gmail.com**
 
 ---
 
